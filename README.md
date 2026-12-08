@@ -2,7 +2,6 @@
 
 UCSF Transplant Anesthesia Research Group
 
-**Download:** green **Code** button → **Download ZIP**, or `git clone` this repository.
 The same instructions are in [`INSTRUCTIONS.html`](INSTRUCTIONS.html) (download and open in a browser). Column definitions: [`data/data_dictionary.md`](data/data_dictionary.md).
 
 | Language | Format | AI tools | Send us |
