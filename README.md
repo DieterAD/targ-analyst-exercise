@@ -25,8 +25,8 @@ Files: `data/registry.csv` (ours) and `data/site_upload.csv` (sent by a site). I
 ### Task B · A multi-center extract
 Files: `data/redcap_extract.csv` (our database) and `data/srtr_txli.csv` (the national transplant registry, SRTR).
 1. **Cases per center** with a transplant in 2025.
-2. **Link** REDCap to SRTR: how did you link them, how many linked, which didn't?
-3. **Agreement per center** for sex, and for MELD within ±3 points.
+2. **Link** REDCap to SRTR. Which columns identify the same case in both files? Show how you checked that this link is reliable, report how many cases linked and which didn't, and note any limitations.
+3. **Agreement per center**, for all linked cases, for sex and for MELD within ±3 points.
 
 Know before you start:
 - `id` is numbered by each center.
